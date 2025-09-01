@@ -1,0 +1,207 @@
+git<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chatPage"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ChatActivity">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/button_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@+id/online"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/online_status"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="20dp"
+       />
+    <TextView
+        android:id="@+id/txtUserNameame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="\@tomcruise"
+        app:layout_constraintStart_toEndOf="@id/online"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="5dp"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:id="@+id/lastSeen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Last active: 10 sec ago"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintTop_toBottomOf="@id/online"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="10dp"
+        android:textSize="15sp"
+        android:textColor="@color/txtGray"/>
+
+    <ImageView
+        android:id="@+id/btnCall"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:src="@drawable/voice_call"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnBack"
+        android:layout_marginEnd="15dp" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/chat"
+        android:layout_width="match_parent"
+        android:layout_height="570dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnCall"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@color/dashGray">
+
+        <ImageView
+            android:id="@+id/avatar1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/avatar"
+            app:layout_constraintTop_toTopOf="@id/chat"
+            app:layout_constraintEnd_toEndOf="@id/chat"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="25dp"/>
+        <TextView
+            android:id="@+id/masseg1"
+            android:layout_width="280dp"
+            android:layout_height="70dp"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:text="Hey! How are you? It’s been a while. How is your travel to UK?"
+            android:background="@drawable/r_massege_box"
+            app:layout_constraintTop_toTopOf="@id/avatar1"
+            app:layout_constraintEnd_toStartOf="@id/avatar1" />
+        <ImageView
+            android:id="@+id/avatar2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image_avatar5"
+            app:layout_constraintTop_toBottomOf="@id/masseg1"
+            app:layout_constraintStart_toStartOf="@id/chat"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="10dp"/>
+
+        <TextView
+            android:id="@+id/masseg2"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:text="Hey too!"
+            android:background="@drawable/l_massege_box"
+            app:layout_constraintTop_toTopOf="@id/avatar2"
+            app:layout_constraintStart_toEndOf="@id/avatar2" />
+        <TextView
+            android:id="@+id/masseg3"
+            android:layout_width="280dp"
+            android:layout_height="90dp"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:text="Its great, UK is awesome, espesially London. New job is good so far! How about you?"
+            android:background="@drawable/l_massege_box"
+            app:layout_constraintTop_toBottomOf="@id/masseg2"
+            app:layout_constraintStart_toEndOf="@id/avatar2" />
+
+        <ImageView
+            android:id="@+id/avatar3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/avatar"
+            app:layout_constraintTop_toBottomOf="@id/masseg3"
+            app:layout_constraintEnd_toEndOf="@id/chat"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="25dp"/>
+        <TextView
+            android:id="@+id/masseg4"
+            android:layout_width="220dp"
+            android:layout_height="75dp"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:text="I’m fine, i’m thinking about new project. I want to open an online store"
+            android:background="@drawable/r_massege_box"
+            app:layout_constraintTop_toTopOf="@id/avatar3"
+            app:layout_constraintEnd_toStartOf="@id/avatar3" />
+        <TextView
+            android:id="@+id/masseg5"
+            android:layout_width="220dp"
+            android:layout_height="75dp"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="But  I don’t know what to sell. Maybe I will sell stones and water"
+            android:background="@drawable/r_massege_box"
+            app:layout_constraintTop_toBottomOf="@id/masseg4"
+            app:layout_constraintEnd_toStartOf="@id/avatar3" />
+        <ImageView
+            android:id="@+id/avatar4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image_avatar5"
+            app:layout_constraintTop_toBottomOf="@id/masseg5"
+            app:layout_constraintStart_toStartOf="@id/chat"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="10dp"/>
+        <TextView
+            android:id="@+id/masseg6"
+            android:layout_width="280dp"
+            android:layout_height="90dp"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:text="Yeah it’s great idea, you know - everyone needs water, I dont know about stones xD"
+            android:background="@drawable/l_massege_box"
+            app:layout_constraintTop_toBottomOf="@id/masseg5"
+            app:layout_constraintStart_toEndOf="@id/avatar4"
+            app:layout_constraintTop_toTopOf="@id/avatar4"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/massegeBox"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="90dp"
+        android:layout_marginTop="12dp"
+        app:boxStrokeColor="@color/dashGray"
+        app:layout_constraintTop_toBottomOf="@id/chat">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/txtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Say something" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/send"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="5dp"
+        android:layout_marginEnd="15dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
